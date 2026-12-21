@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #e5e7eb;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Ukuran standar kertas A4 */
+.a4-container {
+  background: #ffffff;
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto;
+  padding: 20mm;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #111827;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.5px;
+}
+
+.header .role {
+  font-size: 14px;
+  color: #4f46e5;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.contact {
+  text-align: right;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.section {
+  margin-bottom: 22px;
+}
+
+.section h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #4f46e5;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 28px;
+}
+
+.item {
+  margin-bottom: 16px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 6px;
+}
+
+.item-header h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.item-header span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+ul {
+  padding-left: 18px;
+  font-size: 13px;
+  color: #374151;
+}
+
+ul li {
+  margin-bottom: 4px;
+}
+
+.clean-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skills span {
+  background-color: #eef2ff;
+  color: #4338ca;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* Pengaturan khusus saat diekspor ke PDF */
+@media print {
+  body {
+    background: none;
+    padding: 0;
+  }
+  .a4-container {
+    box-shadow: none;
+    margin: 0;
+    width: 100%;
+  }
+}
